@@ -2,11 +2,29 @@ body{
     padding : 0;
     margin: 0;
 }
+@font-face {
+     font-family: "Shlop";
+     src: url("fonts/shlop.otf") format("opentype");
+     font-weight: normal;
+     font-style: normal;
+     font-display: swap;
+}
+
+@font-face {
+    font-family: "Scary";
+    src: url("fonts/Scary\ PERSONAL\ USE\ ONLY!.ttf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
+
+
 .navbar{
     width: 100%;
     height: 7vh;
     position: fixed;
-    background-color: hsla(25, 76%, 31%, 95%);
+    background-color: #421f06f2;
     display: flex;
     justify-content: center;
     flex-direction: row;
@@ -14,9 +32,10 @@ body{
     container-type: inline-size;
     overflow: hidden;
     z-index: 100;
+    font-family: Scary;
 }
 .icon {
-    color: #d2691e;
+    color: #9b7254;
     flex-shrink: 1;
     font-size: clamp(0rem, 5.7cqh, 10rem);
     display: inline-flex;
@@ -36,16 +55,16 @@ body{
     display: inline-block;
     position: relative;
     width: 10%;
-    color: #FFF8DC;
+    color: #9b7254;
     height: 100%;
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    font-size: clamp(0rem, 2.3cqh, 5rem);
+    font-size: 3vmin;
     box-sizing: border-box;
 }
 .navelement:hover{
-    background-color: #d2691e;
+    background-color: hsla(25, 83%, 24%, 0.949);
     cursor: pointer;
     transform: scale(1.08);
     transition-duration: 0.15s;
@@ -85,16 +104,17 @@ body{
     
 }
 .title{
-    color: hsl(36, 67%, 64%);
-    font-size: 3em;
+    color: #63310ef2;
+    font-size: 12vmin;
     position: sticky;
-    bottom: 60%;
+    bottom: 58%;
+    font-family: Shlop;
 }
 .homelink{
     text-decoration: none;
     background-color: hsla(0, 100%, 27%, 80%);
     color: #FFF8DC;
-    font-size: 3em;
+    font-size: 6vmin;
     position: absolute;
     width: 15%;
     text-align: center;
@@ -103,6 +123,8 @@ body{
     transition: transform 0.3s ease,
     background-color 0.3s ease,
     box-shadow 0.3s ease;
+    font-family: Scary;
+    bottom: 25%;
 }
 
 .homelink:hover{
@@ -110,3 +132,4 @@ body{
     transform: translateY(-3px) scale(1.05) rotate(1deg);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
 }
+
