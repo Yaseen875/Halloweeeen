@@ -1,6 +1,7 @@
 body{
     padding : 0;
     margin: 0;
+    overflow-x: hidden;
 }
 @font-face {
      font-family: "Shlop";
@@ -110,7 +111,7 @@ body{
     bottom: 58%;
     font-family: Shlop;
 }
-.homelink{
+/* .homelink{
     text-decoration: none;
     background-color: hsla(0, 100%, 27%, 80%);
     color: #FFF8DC;
@@ -132,4 +133,46 @@ body{
     transform: translateY(-3px) scale(1.05) rotate(1deg);
     box-shadow: 0 10px 20px rgba(0, 0, 0, 0.25);
 }
+ */
 
+.about{
+    background-color: rgb(58, 7, 7);
+    width: 100vw;
+    height: 100vh;
+    z-index: 2;
+    position: relative;
+}
+
+.tree{
+    position: relative;
+    top: 7vh;
+    width: 45vw;
+}
+
+.abtcont{
+    display: flex;
+    flex-direction: row;
+}
+
+.abtext{
+    position: relative;
+    top: 20vh;
+    width: 50vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+}
+
+.about-text{
+    color: #63310ef2;
+    font-size: 12vmin;   
+    font-family: Shlop;
+}
+
+.about-p{
+    color: #9b7254;
+    font-family: Scary;
+    font-size: 2em;
+    text-align: center;
+}
