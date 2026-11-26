@@ -136,7 +136,7 @@ body{
  */
 
 .about{
-    background-color: rgb(58, 7, 7);
+    background-color: #3a0707;
     width: 100vw;
     height: 100vh;
     z-index: 2;
@@ -173,6 +173,101 @@ body{
 .about-p{
     color: #9b7254;
     font-family: Scary;
-    font-size: 2em;
+    font-size: 4vmin;
     text-align: center;
 }
+
+.costumes{
+    z-index: 3;
+    position: relative;
+    width: 100vw;
+    height: 100vh;
+    background-color:#3a0707 ;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    align-content: center;
+}
+
+.costumes-img{
+    position: absolute;
+    height: 93vh;
+    top: 7vh;
+    width: 100vw;
+    display: flex;
+    flex-direction: row;
+    z-index: -1;
+}
+
+.costumes-img img{
+    width: 49.6vw;
+}
+
+.costumes-title{
+    color: #63310ef2;
+    font-size: 12vmin;   
+    font-family: Shlop;
+    position: relative;
+    top: -2vh;
+}
+
+.costume-1{
+    transform: rotate(30deg);
+    position: relative;
+    left: -10vw;
+    bottom: 10vh;
+    transition-duration: 0.2s;
+}
+
+.costume-1:hover{
+    transform: rotate(10deg) scale(1.07);
+    transition-duration: 0.2s;
+    cursor: pointer;
+}
+
+.costume-2{
+    transform: rotate(10deg);
+    position: relative;
+    top: 16vh;
+    left: -5vw;
+    transition-duration: 0.2s;
+}
+
+.costume-2:hover{
+    transform: rotate(-10deg) scale(1.07);
+    transition-duration: 0.2s;
+    cursor: pointer;
+}
+
+
+.costume-4{
+    transform: rotate(-30deg);
+    position: relative;
+    right: -10vw;
+    transition-duration: 0.2s;
+}
+
+.costume-4:hover{
+    transform: rotate(-10deg) scale(1.07);
+    transition-duration: 0.2s;
+    cursor: pointer;
+}
+
+.costume-3{
+    transform: rotate(-10deg);
+    position: relative;
+    bottom: 10vh;
+    transition-duration: 0.2s;
+}
+
+
+.costume-3:hover{
+    transform: rotate(10deg) scale(1.07);
+    transition-duration: 0.2s;
+    cursor: pointer;
+}
+
+.costumes-photos img{
+    width: 18vw;
+}
+
