@@ -3,6 +3,13 @@ body{
     margin: 0;
     overflow-x: hidden;
 }
+
+a, a:link, a:visited, a:hover, a:active {
+    color: inherit;
+    text-decoration: inherit;
+    cursor: pointer;
+}
+
 @font-face {
      font-family: "Shlop";
      src: url("fonts/shlop.otf") format("opentype");
@@ -72,7 +79,7 @@ body{
     transform-origin: center;
 }
 .icon:hover{
-    color: hsl(25, 75%, 57%);
+    color: hsl(25, 40%, 47%);
     cursor: pointer;
     transform: scale(1.08);
     transition-duration: 0.4s;
@@ -271,3 +278,82 @@ body{
     width: 18vw;
 }
 
+.cities{
+    background-color: #3a0707;
+    width: 100vw;
+    height: 100vh;
+    z-index: 2;
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-content: center;
+    align-items: center;
+}
+
+.upperhalf, .lowerhalf{
+    display: flex;
+    flex-direction: row;
+    width: 100vw;
+    justify-content: center;
+    height: 50vh;
+}
+
+.upperhalf{
+    align-items: end;
+}
+
+.citycard{
+    width: 33.333333vw;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.city{
+    color: #9b7254;
+    background-color: #421f06f2;
+    width: 21vw;
+    text-align: center;
+    font-family: Scary;
+    font-size: 6vmin;
+    transition:
+    transform 0.3s cubic-bezier(.2, 1.4, .4, 1),
+    box-shadow 0.3s ease;
+    height: 7vh;
+}
+
+.upperhalf .city:hover{
+    transform:
+    scale(1.05) translateY(-3px) rotate(1deg);
+    cursor: pointer;
+    box-shadow: 0 10px 0 rgba(0, 0, 0, 0.12);
+    background-color: hsla(25, 83%, 20%, 0.949);
+}
+
+.lowerhalf .city:hover{
+    transform:
+    scale(1.05) translateY(3px) rotate(-1deg);
+    cursor: pointer;
+    box-shadow: 0 -10px 0 rgba(0, 0, 0, 0.12);
+    background-color: hsla(25, 83%, 20%, 0.949);
+}
+
+.cityimg{
+    height: 20vh;
+}
+
+.citytext{
+    font-family: Scary;
+    color: #9b7254;
+    font-size: 2vmin;
+    text-align: center;
+}
+
+.dropdown, .dropup{
+    width: 21vw;
+    display: none;
+    flex-direction: column;
+    align-items: center;
+}
