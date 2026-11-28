@@ -207,7 +207,8 @@ a, a:link, a:visited, a:hover, a:active {
 }
 
 .costumes-img img{
-    width: 49.6vw;
+    width: 100vw;
+    pointer-events: none;
 }
 
 .costumes-title{
@@ -322,6 +323,8 @@ a, a:link, a:visited, a:hover, a:active {
     transform 0.3s cubic-bezier(.2, 1.4, .4, 1),
     box-shadow 0.3s ease;
     height: 7vh;
+    border-radius: 1.5vmin;
+    z-index: 2;
 }
 
 .upperhalf .city:hover{
@@ -347,13 +350,30 @@ a, a:link, a:visited, a:hover, a:active {
 .citytext{
     font-family: Scary;
     color: #9b7254;
-    font-size: 2vmin;
+    font-size: 1vw;
     text-align: center;
+    white-space: nowrap;
+    overflow: hidden;
+    text-overflow: ellipsis;
 }
 
 .dropdown, .dropup{
     width: 21vw;
-    display: none;
+    display: flex;
     flex-direction: column;
     align-items: center;
+    opacity: 0;
+    max-height: 0;
+    transition: 
+        max-height 0.5s ease
+        opacity 0.2s ease;
+}
+
+.citycard.open .dropdown,
+.citycard.open .dropup{
+    max-height: 28vh;
+    opacity: 1;
+    transition:
+        max-height 0.5s ease,
+        opacity 0.4s ease 0.2s;
 }
