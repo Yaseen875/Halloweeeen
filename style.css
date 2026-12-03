@@ -4,10 +4,39 @@ body{
     overflow-x: hidden;
 }
 
+body,
+.cities,
+.movies {
+    overflow-anchor: none;
+}
+
 a, a:link, a:visited, a:hover, a:active {
     color: inherit;
     text-decoration: inherit;
     cursor: pointer;
+}
+
+a::selection{
+    background-color: transparent;
+}
+
+img::selection{
+    background-color: transparent;
+}
+
+h3::selection, li::selection{
+    background-color: #9b7254;
+    color: #421f06f2;
+}
+
+h2::selection, h1::selection{
+    background-color: #63310ef2;
+    color: #9b7254;
+}
+
+p::selection{
+    background-color: #9b7254;
+    color: #3a0707;
 }
 
 @font-face {
@@ -353,6 +382,17 @@ a, a:link, a:visited, a:hover, a:active {
 
 .cityimg{
     height: 20vh;
+    transition-duration: 0.3s;
+}
+
+.upperhalf .cityimg:hover{
+    transform: scale(1.05) rotate(0.8deg) translateY(-10px);
+    transition-duration: 0.3s;
+}
+
+.lowerhalf .cityimg:hover{
+    transform: scale(1.05) rotate(-0.8deg) translateY(10px);
+    transition-duration: 0.3s;
 }
 
 .citytext{
