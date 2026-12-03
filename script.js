@@ -21,3 +21,9 @@ cards.forEach(card => {
         }
     });
 });
+
+document.querySelectorAll('.homebtn').forEach((btn)=>{
+    btn.addEventListener('click', (e)=> {
+    window.scrollTo({top: 0, behavior : "smooth"});
+})
+})
