@@ -26,6 +26,14 @@ a, a:link, a:visited, a:hover, a:active {
     font-display: swap;
 }
 
+@font-face {
+    font-family: "Horror";
+    src: url("fonts/Crimson\ Horror\ One.otf") format("opentype");
+    font-weight: normal;
+    font-style: normal;
+    font-display: swap;
+}
+
 
 
 .navbar{
@@ -279,7 +287,7 @@ a, a:link, a:visited, a:hover, a:active {
     width: 18vw;
 }
 
-.cities{
+.cities, .movies{
     background-color: #3a0707;
     width: 100vw;
     height: 100vh;
@@ -367,6 +375,7 @@ a, a:link, a:visited, a:hover, a:active {
     transition: 
         max-height 0.5s ease
         opacity 0.2s ease;
+    pointer-events: none;
 }
 
 .citycard.open .dropdown,
@@ -376,4 +385,10 @@ a, a:link, a:visited, a:hover, a:active {
     transition:
         max-height 0.5s ease,
         opacity 0.4s ease 0.2s;
+    pointer-events: all;
+}
+
+.movietext{
+    font-family: 'Horror';
+    word-spacing: -3px;
 }
